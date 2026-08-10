@@ -1,6 +1,6 @@
 # Reading List – JavaScript
 
-A simple web application for managing a personal reading list, built with **Node.js, Express, MongoDB and Pug**.
+A simple web application for managing a personal reading list, built with **Node.js, Express and MongoDB**.
 
 The application allows users to add books to their reading list, mark books as read, and remove books from the list. Book data is stored in MongoDB using Mongoose.
 
