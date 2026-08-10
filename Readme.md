@@ -172,19 +172,6 @@ This makes the project suitable for demonstrating:
 * MongoDB connectivity
 * Cloud application deployment
 
-## Learning Objectives
-
-This project provides practical experience with:
-
-* Building a Node.js web application
-* Creating Express routes
-* Working with MongoDB and Mongoose
-* Server-side rendering with Pug
-* Managing environment variables
-* Integrating Azure services
-* Storing application secrets in Azure Key Vault
-* Preparing a web application for cloud deployment
-
 ## Project Context
 
 **Course:** SoftUni – Containers and Cloud
